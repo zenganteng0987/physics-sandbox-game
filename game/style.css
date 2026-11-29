@@ -1,0 +1,108 @@
+/* style.css — the Tumbleworks yard chrome: top bar, toolbar, stage, controls.
+   The bars float over the canvas so the whole game fits one 1280x720 view. */
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { height: 100%; }
+body {
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  background: #1d2b3a;
+  color: #f2ede3;
+  width: 1280px;
+  height: 720px;
+  overflow: hidden;
+  position: relative;
+}
+.topbar {
+  position: absolute;
+  top: 0; left: 0; right: 0;
+  z-index: 3;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  padding: 8px 14px;
+  background: rgba(29, 43, 58, 0.92);
+}
+.brand { display: flex; flex-direction: column; }
+.logo { font-size: 28px; font-weight: 900; letter-spacing: 1px; color: #ffd94d; }
+.tagline { font-size: 13px; color: #bcd3e0; }
+.challenge {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  background: #24384c;
+  border: 2px solid #3d5a75;
+  border-radius: 10px;
+  padding: 4px 12px;
+  min-width: 420px;
+}
+.mode-name { font-size: 15px; font-weight: 800; color: #ffd94d; }
+.score-line { font-size: 18px; font-weight: 800; color: #ffffff; }
+.challenge-msg { font-size: 12px; color: #bcd3e0; }
+.toolbar {
+  position: absolute;
+  top: 96px; left: 0; right: 0;
+  z-index: 3;
+  display: flex;
+  gap: 8px;
+  padding: 0 14px;
+}
+.tool-btn {
+  flex: 1;
+  padding: 11px 4px;
+  font-size: 17px;
+  font-weight: 700;
+  color: #1d2b3a;
+  background: #f2ede3;
+  border: 3px solid #b8a888;
+  border-radius: 10px;
+  cursor: pointer;
+}
+.tool-btn:hover { background: #ffe9a8; }
+.tool-btn.active {
+  background: #ffd94d;
+  border-color: #e05252;
+  box-shadow: 0 0 0 3px rgba(224, 82, 82, 0.55);
+}
+.stage { position: absolute; inset: 0; }
+#game-canvas {
+  display: block;
+  width: 1280px;
+  height: 720px;
+}
+.scene-card {
+  position: absolute;
+  left: 14px;
+  bottom: 66px;
+  z-index: 2;
+  background: rgba(29, 43, 58, 0.88);
+  border-radius: 10px;
+  padding: 10px 14px;
+  display: flex;
+  flex-direction: column;
+}
+.scene-card strong { font-size: 20px; color: #ffd94d; letter-spacing: 1px; }
+.scene-card span { font-size: 14px; color: #f2ede3; }
+.controls {
+  position: absolute;
+  left: 0; right: 0; bottom: 0;
+  z-index: 3;
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  padding: 10px 14px;
+  background: rgba(29, 43, 58, 0.92);
+}
+.action-btn {
+  padding: 9px 18px;
+  font-size: 16px;
+  font-weight: 800;
+  color: #1d2b3a;
+  background: #f2ede3;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+}
+.action-btn:hover { background: #ffe9a8; }
+.action-btn.demolish { background: #e05252; color: #fff; }
+.action-btn.demolish:hover { background: #f06a6a; }
+.help { font-size: 13px; color: #bcd3e0; margin-left: 6px; }

@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tumbleworks — Gravity Yard physics sandbox</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">
+    <span class="logo">🧱 TUMBLEWORKS</span>
+    <span class="tagline">Gravity Yard — build it, break it, rebuild it</span>
+  </div>
+  <div id="challenge-panel" class="challenge">
+    <span class="mode-name">Topple the Tower</span>
+    <span class="score-line">TOPPLED 0 / 18 blocks</span>
+    <span class="challenge-msg">Build, then press DEMOLISH to bring it down.</span>
+  </div>
+</header>
+<nav id="toolbar" class="toolbar" aria-label="Build toolbar"></nav>
+<main class="stage">
+  <canvas id="game-canvas" width="1280" height="720"></canvas>
+  <div class="scene-card">
+    <strong id="scene-title">TOPPLE THE TOWER</strong>
+    <span id="scene-hint">The wrecking ball is swinging in — watch it fall!</span>
+  </div>
+</main>
+<footer class="controls">
+  <button id="btn-play" class="action-btn">⏸ Pause</button>
+  <button id="btn-demolish" class="action-btn demolish">💥 DEMOLISH</button>
+  <button id="btn-reset" class="action-btn">↺ Reset scene</button>
+  <button id="btn-clear" class="action-btn">🧹 Clear my parts</button>
+  <span class="help">Keys 1–7 pick a tool • R rotates • Space pauses • D demolishes • Drag parts with Grab</span>
+</footer>
+<script type="module" src="main.js"></script>
+</body>
+</html>
